@@ -1,5 +1,14 @@
 [
   {
+    "id": "2026-12-14",
+    "date": "2026-12-14",
+    "weekLabel": "2026년 12월 3주차",
+    "title": "Qwen 4 온디바이스·엔비디아 전력망 데이터센터로 AI 인프라 재편, OpenAI·앤트로픽 PQC 공동성명·얀 탈린 학습 중단 촉구로 AI 거버넌스 쟁점화, Copilot Fusion·Sierra·Mistral Crash Dynamics·Ash로 코딩·피지컬 AI 상용화 가속",
+    "summary": "허깅페이스 Qwen 4 온디바이스 공개·엔비디아 전력망 연동형 데이터센터·2027 쿠버네티스 표준 아키텍처가 함께 발표되며 AI 인프라가 엣지·전력·플랫폼 레이어에서 동시 재편됐다. OpenAI·앤트로픽이 양자 후 암호(PQC) 표준 전환을 공동 촉구하고 앤트로픽 투자자 얀 탈린이 고성능 모델 학습 중단을 요구했으며 엔비디아 주주가 중국 밀반입 논란으로 이사회에 소송을 제기해 AI 안전·수출통제·지배구조가 전면 쟁점화됐다. GitHub Copilot Fusion 1위·Sierra 3개월→2일·OpenAI·세일즈포스 확장, Mistral Crash Dynamics·허깅페이스 Ash·엔비디아 공장 로봇으로 코딩 에이전트와 피지컬 AI가 실배치 단계에 진입했다.",
+    "views": 0,
+    "file": "reports/weekly_ai_it_report_2026-12-14.html"
+  },
+  {
     "id": "2026-12-07",
     "date": "2026-12-07",
     "weekLabel": "2026년 12월 2주차",
